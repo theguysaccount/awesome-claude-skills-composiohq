@@ -337,6 +337,8 @@ Pre-built workflow skills for 78 SaaS apps via [Rube MCP (Composio)](https://com
 
 **Zoom & Meetings**
 - [Zoom Automation](./zoom-automation/) - Automate Zoom: meetings, recordings, participants, webinars, and reports.
+- [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, MICR checks, bulk CSV campaigns, and USPS EDDM saturation drops) directly from Claude over Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe Checkout or autonomous HTTP x402 Base USDC settlement.
+
 
 ## Getting Started
 
