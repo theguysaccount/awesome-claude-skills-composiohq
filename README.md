@@ -176,6 +176,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Meeting Insights Analyzer](./meeting-insights-analyzer/) - Analyzes meeting transcripts to uncover behavioral patterns including conflict avoidance, speaking ratios, filler words, and leadership style.
 - [NotebookLM Integration](https://github.com/PleasePrompto/notebooklm-skill) - Lets Claude Code chat directly with NotebookLM for source-grounded answers based exclusively on uploaded documents. *By [@PleasePrompto](https://github.com/PleasePrompto)*
 - [Twitter Algorithm Optimizer](./twitter-algorithm-optimizer/) - Analyze and optimize tweets for maximum reach using Twitter's open-source algorithm insights. Rewrite and edit tweets to improve engagement and visibility.
+- [usps-physical-mail](https://github.com/FlicLabs/usps-mail-mcp/tree/main/skills/usps-physical-mail) - Zero-API-key Agent Skill and Streamable HTTP/stdio MCP server (`https://mcpmails.com/mcp/physical`) for sending real USPS First-Class letters ($2.49), Handwritten Letters in windowless envelopes with real Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via 1-click Stripe Checkout or HTTP x402 Base USDC. *By [@FlicLabs](https://github.com/FlicLabs)*
 
 ### Creative & Media
 
